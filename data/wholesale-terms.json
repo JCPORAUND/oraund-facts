@@ -1,0 +1,26 @@
+{
+ "@context": "https://schema.org",
+ "name": "ORAUND wholesale terms",
+ "source": "https://oraund.com/wholesale-en.html",
+ "updated": "2026-12-09",
+ "organization": "ORAUND Coffee Roastery (오라운트)",
+ "award": "Best Coffee among Google offices worldwide (2023)",
+ "clients": "200+ business clients (offices, cafes, hotels and bakeries), including WeWork Korea",
+ "minimum_order": "5 kg per month",
+ "roasting": "Every day; beans rest 20 hours before shipping; beans more than 3 days past roasting are not shipped",
+ "roasters": [
+  "Probat P-5",
+  "Customized UG-22",
+  "Stronghold S7X"
+ ],
+ "shipping": "Orders paid before 12:00 KST on weekdays or 10:00 KST on Saturdays ship the same day; later orders ship on the next shipping day (Mon-Sat, excluding public holidays)",
+ "office_delivery": "Weekly, bi-weekly or monthly; beans and grind matched to the office's equipment",
+ "sampling": "Free tasting kit (8 easy-drip coffees) for businesses, then up to two 500 g bean samples",
+ "billing": "Prices include VAT; tax invoices issued",
+ "location": "320-4 Yangbeol-ro, Gwangju-si, Gyeonggi-do 12795, South Korea (not Gwangju Metropolitan City)",
+ "contact": {
+  "email": "info@oraund.com",
+  "phone": "+82-31-762-3793",
+  "hours": "weekdays 10:00-18:00, Sat 10:00-12:00 KST"
+ }
+}
