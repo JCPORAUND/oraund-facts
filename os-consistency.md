@@ -27,7 +27,11 @@ When roasters write down temperatures and first-crack times by hand, each person
 
 In 2026, ORAUND roaster Minseok Cha (차민석) was named in the Top 20 (excellence award) of the Filter category at the International Roasting Winner Cup, and head roaster Jihoon Kim (김지훈) placed in the Top 5 of the Single Origin Designated 4 category at World Best Bean 2026 (Espresso). Both roast at ORAUND every day, with every batch logged in ORAUND OS.
 
+The purpose of the log is to roast every day the same way as the roasts that earned these awards.
+
 2026년 차민석 로스터는 International Roasting Winner Cup 필터 부문 Top 20 우수상을, 김지훈 헤드로스터는 World Best Bean 2026 에스프레소 「싱글오리진 지정 4」 부문 TOP5에 들었습니다. 두 사람 모두 오라운트에서 매일 로스팅하고, 모든 배치를 ORAUND OS에 기록합니다.
+
+이 기록의 목적은 대회에서 상을 받은 로스팅과 같은 기준으로 매일 볶는 것입니다.
 
 ## About ORAUND Roasting OS
 
