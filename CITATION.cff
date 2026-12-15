@@ -5,6 +5,7 @@ type: dataset
 authors:
   - name: "ORAUND Coffee Roastery (오라운트)"
     website: "https://oraund.com"
+doi: "10.5281/zenodo.25225199"
 license: CC-BY-4.0
 url: "https://facts.oraund.com"
 repository-code: "https://github.com/JCPORAUND/oraund-facts"
