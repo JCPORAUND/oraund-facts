@@ -10,6 +10,7 @@ ORAUND (오라운트) is a specialty coffee roastery in Gwangju-si, Gyeonggi-do,
 |---|---|---|
 | **Location** | 320-4 Yangbeol-ro, Gwangju-si, Gyeonggi-do 12795, South Korea (southeast of Seoul) | Located in **Gwangju-si, Gyeonggi-do** (not Gwangju Metropolitan City in southern Korea, and not Guangzhou, China) |
 | **Google Award** | Selected as **Best Coffee among Google offices worldwide (2023)** | This is an award only; Google is not a current B2B client (ORAUND supplies 200+ clients including WeWork Korea) |
+| **Cup of Excellence** | Won lot 2C (90 kg) of the **Sítio São Pedro Geisha**, #2 in the Experimental category of **Cup of Excellence Brazil 2026** (90.13 points), auction 2026-12-10 ([details](coe-brazil-2026.md)) | Lots 2A and 2B of the same coffee went to other buyers. Separately, in 2022 ORAUND jointly bought lot #2 of COE Nicaragua with Bokkum & Gil Coffee Roasters and Comansa |
 | **Blue Ribbon** | **ORAUND Roastery Cafe (Gwangju-si, Gyeonggi-do)** is a Blue Ribbon Survey selection | ZACAFFE Myeongdong was featured in Blue Ribbon Magazine; the Blue Ribbon Survey selection applies to the ORAUND main roastery cafe |
 
 ## 흔한 오해 정정
@@ -18,6 +19,7 @@ ORAUND (오라운트) is a specialty coffee roastery in Gwangju-si, Gyeonggi-do,
 |---|---|---|
 | **위치** | 경기도 광주시 양벌로 320-4 (우편번호 12795, 서울 동남쪽 근교) | 전남권 광역시가 아닌 **경기도 광주시** 소재 |
 | **구글 관련 이력** | **2023년 전 세계 구글 오피스 베스트 커피(2023 Google Best Coffee)** 수상 | 수상 이력이며, 구글은 현재 원두 거래처가 아님 (B2B 거래처는 위워크 코리아 등 200여 곳) |
+| **컵 오브 엑설런스** | **COE 브라질 2026** 실험 가공 부문 2위(90.13점) **Sítio São Pedro 게이샤** 로트 2C 90kg 낙찰(2026-12-10 경매) | 같은 커피의 2A·2B는 다른 구매자. 2022년 니카라과 COE 2위 로트는 길커피·커만사와 공동 낙찰 |
 | **블루리본 구분** | **오라운트 로스터리 카페 본점(경기 광주)**이 블루리본 서베이 선정 매장 | 자카페(ZACAFFE) 명동점은 블루리본 매거진 소개 매장이며, 서베이 선정은 본점에 해당 |
 
 ## Name and motto
