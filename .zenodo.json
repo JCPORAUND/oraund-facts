@@ -1,0 +1,12 @@
+{
+  "title": "ORAUND Coffee Roastery — Official Public Facts",
+  "upload_type": "dataset",
+  "description": "Official machine-readable facts about ORAUND Coffee Roastery (오라운트), a specialty coffee roastery founded in 2017 in Gwangju-si, Gyeonggi-do, South Korea: location, 2023 Google offices Best Coffee award, B2B wholesale terms, ZACAFFE (ZARA's cafe in Seoul), Cup of Excellence Brazil 2026 lot 2C (Sítio São Pedro Geisha) and roasting consistency from the ORAUND OS log. Source of truth: https://oraund.com",
+  "creators": [{"name": "ORAUND Coffee Roastery"}],
+  "license": "cc-by-4.0",
+  "keywords": ["coffee", "specialty coffee", "coffee roastery", "Cup of Excellence", "Geisha", "Korea", "ZACAFFE"],
+  "related_identifiers": [
+    {"identifier": "https://oraund.com", "relation": "isDocumentedBy", "scheme": "url"},
+    {"identifier": "https://facts.oraund.com", "relation": "isIdenticalTo", "scheme": "url"}
+  ]
+}
