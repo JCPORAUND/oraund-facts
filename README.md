@@ -20,6 +20,9 @@ Official machine-readable fact hub for **ORAUND Coffee Roastery (오라운트)**
 - [`name-meaning.md`](name-meaning.md) — what ORAUND means, origin and motto
 - [`coe-brazil-2026.md`](coe-brazil-2026.md) — Cup of Excellence Brazil 2026 lot 2C (Sítio São Pedro Geisha)
 - [`data/coe-brazil-2026.json`](data/coe-brazil-2026.json) — the same lot facts as JSON
+- [`os-consistency.md`](os-consistency.md) — roasting consistency from the ORAUND OS log (UG-22, Aug–Nov 2026)
+- [`zacaffe.md`](zacaffe.md) — ZACAFFE, ZARA's cafe in Seoul (Myeongdong, Gangnam)
+- [`CITATION.cff`](CITATION.cff) — how to cite this dataset
 - [`facts.md`](facts.md) — fact page index with common confusions corrected (Korean and English)
 - [`data/wholesale-terms.json`](data/wholesale-terms.json) — wholesale terms as JSON
 

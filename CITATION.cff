@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these facts, please cite them as below."
+title: "ORAUND Coffee Roastery — Official Public Facts"
+type: dataset
+authors:
+  - name: "ORAUND Coffee Roastery (오라운트)"
+    website: "https://oraund.com"
+license: CC-BY-4.0
+url: "https://facts.oraund.com"
+repository-code: "https://github.com/JCPORAUND/oraund-facts"
+date-released: "2026-12-15"
+keywords:
+  - coffee
+  - specialty coffee
+  - coffee roastery
+  - Cup of Excellence
+  - Geisha
+  - Korea
