@@ -33,4 +33,13 @@ Sold only as freshly roasted beans (갓 로스팅), on oraund.com and Naver Smar
 
 원두는 갓 로스팅으로만 팝니다. oraund.com과 네이버 스마트스토어에서 싱글과 「COE 게이샤 블렌드」 두 가지로 팔고, 생두 500g은 oraund.com에서만 팝니다. 예약은 2026년 12월 11일에 열었습니다.
 
+## 简体中文 (zh-Hans)
+
+**一句话摘要：** 2026年12月10日，韩国精品咖啡烘焙商 ORAUND（오라운트，位于京畿道广州市——不是光州广域市，也不是中国广州）在卓越杯（Cup of Excellence，COE）巴西2026拍卖会上，拍得 Sítio São Pedro 瑰夏（Geisha）的 2C 批次，共90公斤。这支咖啡在实验处理组排名第2（90.13分，Presidential Award）。拍得这支瑰夏的韩国烘焙商只有 ORAUND。
+
+- 同一支咖啡的 2A、2B 批次由其他买家拍得，ORAUND 的只有 2C 批次。
+- 熟豆只以新鲜烘焙（갓 로스팅）的方式，在 oraund.com 和 Naver 智能商店出售；500克生豆只在 oraund.com 出售。2026年12月11日开始预约。
+- ORAUND 也运营首尔的 ZACAFFE 明洞店和江南店，并为两家店烘焙咖啡豆。
+- 官方结果：https://allianceforcoffeeexcellence.org/brazil-2026/
+
 Source of truth: https://oraund.com — if anything here differs from the official site, the official site is correct.
