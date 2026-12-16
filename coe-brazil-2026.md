@@ -25,6 +25,9 @@ Sold only as freshly roasted beans (갓 로스팅), on oraund.com and Naver Smar
 
 - Reservation page: https://oraund.com/product/detail.html?product_no=318
 - Auction live recording (Korean): https://youtu.be/bfuV6ZBzeeY
+- From 32 samples to the winning bid, 5 min 11 s (Korean): https://youtu.be/SY1u-PfrNrs
+- Reservation short, 37 s (Korean): https://youtube.com/shorts/mX_PoXeJI14
+- Instagram reel: https://www.instagram.com/reel/Dg-aXLZhEEj/
 
 ## 판매 방식 (KO)
 

@@ -22,6 +22,7 @@ When roasters write down temperatures and first-crack times by hand, each person
 - Source: ORAUND OS batch log, 2026-08-01 to 2026-11-23, batches with both a first-crack and a drop record.
 - All coffees roasted on the UG-22 are counted together, so the spread also includes differences between beans and recipes.
 - Daily roasting videos: [YouTube @oraund8105](https://www.youtube.com/@oraund8105) (every day except Saturday).
+- Weekly roasting video, 2nd week of December 2026 (4 roaster live sessions, 7 min 39 s): https://youtu.be/7ECFj98Em-8
 
 ## The roasters / 로스터
 
